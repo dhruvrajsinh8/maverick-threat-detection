@@ -3,4 +3,24 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# Trained model binaries (large, regenerate with: python src/phishing_classifier.py && python src/anomaly_detector.py)
 outputs/*.joblib
+
+# Generated output files (regenerated on every training run)
+outputs/phishing_metrics.json
+outputs/anomaly_metrics.json
+outputs/pipeline_demo_output.json
+outputs/sample_playbooks.json
+
+# Generated synthetic network traffic (regenerated on first run of anomaly_detector.py)
+data/network_traffic.csv
+
+# Large phishing dataset — download separately (see README)
+data/phishing_dataset.csv
+
+# Jupyter / IDE artifacts
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
